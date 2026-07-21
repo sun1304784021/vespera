@@ -4,6 +4,8 @@
 
 基于 React 18 的响应式落地页：使用 `requestAnimationFrame` 驱动的循环视频交叉淡入淡出、Framer Motion 入场动画、液态玻璃 UI，以及透视投影的 Canvas 粒子星空。
 
+**在线访问：** https://sun1304784021.github.io/vespera/
+
 ## 功能特性
 
 - 全幅电影感 Hero，循环视频交叉淡化
@@ -34,6 +36,15 @@ npm run dev
 | `npm run dev` | 启动开发服务器 |
 | `npm run build` | 类型检查并打包生产构建 |
 | `npm run preview` | 预览生产构建结果 |
+
+## 部署（GitHub Pages）
+
+推送到 `main` 后，GitHub Actions 会自动构建并发布静态站点。
+
+1. 仓库设置：**Settings → Pages → Build and deployment → Source 选择 GitHub Actions**
+2. 工作流成功后访问：https://sun1304784021.github.io/vespera/
+
+也可在 **Actions** 页手动重新运行 `Deploy to GitHub Pages`。
 
 ## 项目结构
 

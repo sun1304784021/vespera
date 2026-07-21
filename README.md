@@ -4,6 +4,8 @@
 
 A responsive React 18 landing page with rAF-driven looping video crossfades, Framer Motion entrances, liquid-glass UI, and a perspective-projected canvas particle field.
 
+**Live site:** https://sun1304784021.github.io/vespera/
+
 ## Features
 
 - Full-bleed cinematic hero with crossfading video loops
@@ -34,6 +36,15 @@ Open the local URL printed by Vite (usually `http://localhost:5173`).
 | `npm run dev` | Start the development server |
 | `npm run build` | Type-check and build for production |
 | `npm run preview` | Preview the production build |
+
+## Deploy (GitHub Pages)
+
+Pushing to `main` triggers GitHub Actions to build and publish the static site.
+
+1. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**
+2. After the workflow succeeds, open: https://sun1304784021.github.io/vespera/
+
+You can also re-run deploy manually from the **Actions** tab (`Deploy to GitHub Pages`).
 
 ## Project structure
 
