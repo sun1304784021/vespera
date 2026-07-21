@@ -66,7 +66,6 @@ This repository uses `.gitignore` to keep the following out of version control:
 - Build outputs (`dist/`, `build/`, `.vite/`)
 - Environment secrets (`.env*`, keys, credentials)
 - Logs, coverage, OS, and IDE noise
-- Local AI tooling folders (`.agents/`, `.openai/`, `.cursor/`)
 
 Do **not** commit secrets or generated build artifacts. Prefer committing source, config, and documentation only.
 
